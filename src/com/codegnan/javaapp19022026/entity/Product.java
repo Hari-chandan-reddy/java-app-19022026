@@ -1,0 +1,57 @@
+package com.codegnan.javaapp19022026.entity;
+
+public class Product {
+//public class Product implements Comparable{
+	private int id;
+	private String productName;
+	private double price;
+	
+	public Product() {
+		
+	}
+
+	public Product(int id, String productName, double price) {
+		this.id = id;
+		this.productName = productName;
+		this.price = price;
+	}
+
+	public int getId() {
+		return id;
+	}
+
+	public String getProductName() {
+		return productName;
+	}
+
+	public double getPrice() {
+		return price;
+	}
+
+	public void setId(int id) {
+		this.id = id;
+	}
+
+	public void setProductName(String productName) {
+		this.productName = productName;
+	}
+
+	public void setPrice(double price) {
+		this.price = price;
+	}
+	
+	/*
+	@Override
+	public int compareTo(Object o) {
+		Product currentObject = this;
+		Product otherObject = (Product) o;
+		
+		if(currentObject.id > otherObject.id) {
+			return 1;
+		} else if(currentObject.id < otherObject.id) {
+			return -1;
+		}
+		return 0;
+	}
+	*/
+}
